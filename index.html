@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Nawar — Systems Administrator &amp; IT Manager</title>
+<meta name="description" content="Mohamed Nawar — Systems Administrator and IT Manager. Microsoft 365, Windows Server, Active Directory, Proxmox, Linux, networking and backup. Egypt.">
+<style>
+  :root{
+    --navy:#003399;
+    --navy-deep:#00205e;
+    --ink:#1a1a1a;
+    --muted:#5a6472;
+    --rule:#dfe4ec;
+    --paper:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:#eef1f6;
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:15px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{
+    max-width:900px;
+    margin:32px auto;
+    background:var(--paper);
+    box-shadow:0 18px 50px rgba(0,32,94,.14);
+    overflow:hidden;
+  }
+
+  /* ---------- header ---------- */
+  header{
+    background:linear-gradient(135deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:#fff;
+    padding:34px 46px 28px;
+  }
+  .name{
+    font-size:36px;
+    letter-spacing:.12em;
+    font-weight:700;
+    margin:0;
+    text-transform:uppercase;
+  }
+  .role{
+    font-size:14px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    margin:8px 0 0;
+    color:#dbe6ff;
+    font-weight:600;
+  }
+  .certs{
+    margin:16px 0 0;
+    padding:12px 0 0;
+    border-top:1px solid rgba(255,255,255,.22);
+    font-size:11.5px;
+    line-height:1.65;
+    color:rgba(255,255,255,.9);
+    letter-spacing:.02em;
+  }
+  .certs b{color:#fff;letter-spacing:.12em;font-size:10.5px;display:block;margin-bottom:4px}
+  .subline{
+    margin:10px 0 0;
+    font-size:11.5px;
+    letter-spacing:.04em;
+    color:rgba(255,255,255,.82);
+  }
+  .contact{
+    margin:14px 0 0;
+    font-size:12.5px;
+    letter-spacing:.03em;
+    color:#fff;
+  }
+  .contact a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
+  .contact span.sep{color:rgba(255,255,255,.45);margin:0 10px}
+
+  /* ---------- body ---------- */
+  main{padding:26px 46px 30px}
+  section{margin:0 0 22px}
+  h2{
+    font-size:11px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--navy);
+    margin:0 0 9px;
+    padding-bottom:5px;
+    border-bottom:1.5px solid var(--navy);
+    font-weight:700;
+  }
+  p{margin:0 0 10px}
+  .tech{
+    font-size:12.5px;
+    color:var(--ink);
+    line-height:1.6;
+  }
+  .tech b{color:var(--navy);letter-spacing:.1em;font-size:10.5px;text-transform:uppercase;margin-right:8px}
+  .profile{font-size:13.5px;color:#2a2f38;text-align:justify}
+  .comp{font-size:12.5px;margin:0 0 7px;line-height:1.6}
+  .comp b{color:var(--navy);font-weight:700}
+
+  /* ---------- experience ---------- */
+  .job{margin:0 0 16px;page-break-inside:avoid;break-inside:avoid}
+  .job-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:16px;
+    border-bottom:1px solid var(--rule);
+    padding-bottom:3px;
+  }
+  .job-title{font-size:14px;font-weight:700;color:var(--navy);margin:0}
+  .job-dates{font-size:11.5px;color:var(--muted);white-space:nowrap;font-weight:600;letter-spacing:.03em}
+  .employer{font-size:12.5px;color:var(--muted);margin:5px 0 6px;font-style:italic}
+  .employer .co{color:var(--ink);font-style:normal;font-weight:600}
+  ul{margin:0;padding-left:17px}
+  li{font-size:12.5px;line-height:1.58;margin:0 0 3px;color:#2a2f38}
+  li::marker{color:var(--navy)}
+
+  /* ---------- footer grid ---------- */
+  .grid{display:flex;gap:34px;flex-wrap:wrap}
+  .grid > div:first-child{flex:2 1 320px}
+  .grid > div:last-child{flex:1 1 160px}
+  .edu{font-size:12.5px;margin:0 0 7px;line-height:1.5}
+  .edu b{color:var(--ink);font-weight:600}
+  .lang{font-size:12.5px;margin:0 0 6px}
+  .lang b{color:var(--navy);font-weight:700;letter-spacing:.04em}
+
+  footer{
+    background:var(--navy);
+    color:#fff;
+    text-align:center;
+    font-size:11.5px;
+    letter-spacing:.05em;
+    padding:12px 20px;
+  }
+  footer a{color:#fff;text-decoration:none}
+
+  /* ---------- screen-only action ---------- */
+  .actions{
+    max-width:900px;margin:0 auto 14px;display:flex;justify-content:flex-end;gap:10px;
+  }
+  .actions button, .actions a{
+    font:inherit;font-size:12.5px;font-weight:600;letter-spacing:.03em;
+    background:var(--navy);color:#fff;border:0;border-radius:6px;
+    padding:9px 16px;cursor:pointer;text-decoration:none;
+  }
+  .actions a{background:#fff;color:var(--navy);border:1px solid #c8d3e6}
+
+  /* ---------- print ---------- */
+  @page{size:A4;margin:9mm 11mm}
+  @media print{
+    body{background:#fff;font-size:8pt}
+    .actions{display:none}
+    .sheet{box-shadow:none;margin:0;max-width:none;overflow:visible}
+    header{padding:11px 14px 9px;background:var(--navy) !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    main{padding:9px 0 0}
+    .name{font-size:17pt;letter-spacing:.1em}
+    .role{font-size:7.6pt;margin-top:4px}
+    .certs{font-size:6.2pt;line-height:1.42;margin-top:7px;padding-top:6px}
+    .certs b{font-size:5.8pt;margin-bottom:2px}
+    .subline{font-size:6.4pt;margin-top:5px}
+    .contact{font-size:7pt;margin-top:6px}
+    h2{font-size:6.8pt;margin-bottom:4px;padding-bottom:2px;border-bottom-width:1px}
+    section{margin-bottom:7px}
+    p{margin:0 0 3px}
+    .profile{font-size:7.2pt;line-height:1.34;text-align:justify}
+    .tech{font-size:6.8pt;line-height:1.35}
+    .tech b{font-size:6pt}
+    .comp{font-size:6.9pt;line-height:1.34;margin-bottom:2px}
+    .job{margin-bottom:7px}
+    .job-head{padding-bottom:1px}
+    .job-title{font-size:7.8pt}
+    .job-dates,.employer{font-size:6.6pt}
+    .employer{margin:2px 0 2px}
+    ul{padding-left:12px}
+    li{font-size:6.9pt;line-height:1.32;margin:0}
+    .edu,.lang{font-size:6.9pt;margin:0 0 2px;line-height:1.32}
+    .grid{gap:18px}
+    footer{font-size:6.2pt;padding:4px 0}
+    a{color:inherit;text-decoration:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="actions">
+  <button type="button" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<article class="sheet">
+
+  <header>
+    <h1 class="name">Mohamed Nawar</h1>
+    <p class="role">Systems Administrator &amp; IT Manager</p>
+    <p class="certs"><b>Certifications</b>MCSE · MCSA · MCP · MCTS · MCITP · CCNA · ITIL v3 · PMP · RHCSA · Proxmox VE Professional · AWS Certified Cloud Practitioner · Azure Fundamentals (AZ-900) · Microsoft 365 Administrator Associate</p>
+    <p class="subline">IT Management · IT Projects &amp; Contracts · Service Desk Leadership · Microsoft 365 · Windows Server · Virtualisation &amp; Cloud · Linux · Proxmox</p>
+    <p class="contact">
+      <a href="tel:+201065666064">+20 106 566 6064</a><span class="sep">|</span>
+      <a href="mailto:nwarictpro@gmail.com">nwarictpro@gmail.com</a><span class="sep">|</span>
+      Egypt
+    </p>
+  </header>
+
+  <main>
+
+    <section>
+      <p class="tech"><b>Core technologies</b>Microsoft 365 · Entra ID · Exchange Online · Windows Server · Active Directory · Proxmox VE · VMware · Hyper-V · Linux · WHM/cPanel · Plesk · Mailcow · Docker · Cisco · Fortinet · SonicWall · PowerShell · Backup &amp; Disaster Recovery</p>
+    </section>
+
+    <section>
+      <h2>Profile</h2>
+      <p class="profile">Hands-on systems administrator and IT manager who owns the environment rather than only supporting it: Microsoft 365 and identity, Windows Server and Active Directory, Proxmox / VMware / Hyper-V virtualisation, Linux, networking and backup, plus service levels, helpdesk and team leadership, vendor and procurement decisions, and IT projects delivered end to end. Bridges business and technology, turning business objectives into practical technical requirements and working fluently with management and technical teams alike. Experience across Egypt and Saudi Arabia, from a 500-user manufacturing plant and a 200-user pharmaceutical operation at a US multinational to a 100-user support company.</p>
+    </section>
+
+    <section>
+      <h2>Core competencies</h2>
+      <p class="comp"><b>Management &amp; Delivery:</b> IT infrastructure &amp; operations management · IT services &amp; project management · ITIL, SLA and service delivery management · team leadership and helpdesk management (Tier 1 &amp; 2) · vendor management, procurement and budget optimisation · business requirements analysis and resource planning · incident, problem and change management</p>
+      <p class="comp"><b>Technical:</b> Microsoft 365 (Exchange Online, SharePoint, Teams, Entra ID) · Windows Server · Active Directory, Group Policy, DNS, DHCP · Proxmox VE, VMware, Hyper-V, LXC · Linux (Ubuntu, Debian), WHM/cPanel, Plesk, Mailcow, Docker · Cisco routing and switching, Fortinet, SonicWall, TCP/IP · PowerShell automation · NAS/SAN, RAID, backup and disaster recovery · IP-PBX and ERP systems</p>
+    </section>
+
+    <section>
+      <h2>Professional experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <h3 class="job-title">IT Manager &amp; Systems Administrator</h3>
+          <span class="job-dates">Oct 2023 – Present</span>
+        </div>
+        <p class="employer"><span class="co">Metro Egypt</span> · Egypt</p>
+        <p class="employer" style="font-style:normal;color:#2a2f38">Microsoft 365 and infrastructure ownership for a 100-user support company.</p>
+        <ul>
+          <li>Own Microsoft 365 end to end (Exchange Online, SharePoint, Teams, Entra ID, licensing and mail flow), plus a four-node Proxmox cluster carrying Windows VMs, Ubuntu servers and LXC containers.</li>
+          <li>Lead service delivery and technical support for 100+ users: incidents, problems and SLAs to an agreed standard, the helpdesk supervised, workloads delegated, and new staff selected and onboarded.</li>
+          <li>Own Active Directory, Group Policy, DNS, DHCP, the IP-PBX and the ERP server; automate recurring Microsoft 365 and Active Directory work in PowerShell and manage Linux hosts and containers over SSH.</li>
+          <li>Deliver IT projects end to end: scope, timelines, KPIs, milestones and closure, with procurement, vendor coordination and licence inventory.</li>
+          <li>Own 100+ endpoints and the network behind them (Layer 3 switching, routers, Wi-Fi, IP surveillance and access systems), automating repeat work with PowerShell and Docker.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3 class="job-title">IT Projects and Service Manager</h3>
+          <span class="job-dates">Sep 2021 – Sep 2023</span>
+        </div>
+        <p class="employer"><span class="co">SoftTrend</span> · Egypt</p>
+        <p class="employer" style="font-style:normal;color:#2a2f38">Data centre and Microsoft infrastructure projects for enterprise clients.</p>
+        <ul>
+          <li>Designed and deployed greenfield data centres on VMware and Proxmox with NAS and SAN storage.</li>
+          <li>Built Windows Server and Active Directory environments for client sites and handed them over to run on.</li>
+          <li>Owned client projects from requirements and architecture through installation, migration and handover, with Agile delivery (epics, sprints and risk).</li>
+          <li>Ran concurrent client projects end to end (scope, plan, delivery, handover), consistently on time and within budget across simultaneous portfolios.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3 class="job-title">IT Systems Manager</h3>
+          <span class="job-dates">Dec 2016 – Aug 2021</span>
+        </div>
+        <p class="employer"><span class="co">Eli Lilly and Company</span> · Egypt</p>
+        <p class="employer" style="font-style:normal;color:#2a2f38">All site IT for a 200-user pharmaceutical enterprise, as the site's senior technical authority.</p>
+        <ul>
+          <li>Led the Tier 1 and Tier 2 helpdesk team: selecting and onboarding staff, delegating workloads, and setting escalation paths and support standards, so issues reached the right tier instead of stalling at the first line.</li>
+          <li>Managed Active Directory, Group Policy and Cisco networking, with incident, problem and service-level management aligned to ITIL v3 and global pharma compliance.</li>
+          <li>Owned the site's infrastructure, endpoints, service desk and vendor relationships, and the IT projects behind them.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3 class="job-title">Senior Systems Administrator</h3>
+          <span class="job-dates">Oct 2013 – Oct 2016</span>
+        </div>
+        <p class="employer"><span class="co">Saudi Arabian Packaging Industry</span> · Saudi Arabia</p>
+        <ul>
+          <li>Supported 500+ users across head office and branches of a packaging plant over VPN and WAN links, on 32 physical and virtual servers running Hyper-V.</li>
+          <li>Administered a multi-domain Active Directory forest, Exchange, SharePoint, Cisco switching, FortiGate firewalls, and NAS on RAID 5 with hot-swap, plus CCTV and IPTV.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <h3 class="job-title">Microsoft Systems Administrator</h3>
+          <span class="job-dates">Apr 2009 – Sep 2013</span>
+        </div>
+        <p class="employer"><span class="co">Ministry of Justice</span> · Egypt</p>
+        <ul>
+          <li>Ran site IT for a 100-user ministry office on IBM Blade Servers and an IBM System x3655 with RAID and hot-swap storage.</li>
+          <li>Managed domain controllers in a tree environment, Cisco routing and switching, and IBM Tivoli backup operations.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div>
+        <h2>Education</h2>
+        <p class="edu"><b>Strategic Management Diploma</b> · Copenhagen Business School, Denmark</p>
+        <p class="edu"><b>Bachelor's degree, Hospitality Administration / Management</b> · Abou-Quier Higher Institute, Egypt · 2003 – 2007</p>
+        <p class="edu"><b>Project Management Professional (PMP)</b> · New Horizons / PMI</p>
+      </div>
+      <div>
+        <h2>Languages</h2>
+        <p class="lang"><b>Arabic</b> · Native</p>
+        <p class="lang"><b>English</b> · Fluent</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Mohamed Nawar &nbsp;|&nbsp; <a href="mailto:nwarictpro@gmail.com">nwarictpro@gmail.com</a> &nbsp;|&nbsp; <a href="tel:+201065666064">+20 106 566 6064</a> &nbsp;|&nbsp; Egypt
+  </footer>
+
+</article>
+</body>
+</html>
